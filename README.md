@@ -41,8 +41,7 @@ The Power BI dashboard provides:
 	•	Promotion Insights: Promo coverage, discount depth, and retailer comparison.
 	•	Competitive Benchmarking: Price gaps between Amazon and Tesco.
 
-<img width="1241" height="698" alt="Screenshot 2025-09-02 at 20 55 34" src="https://github.com/user-attachments/assets/718d8cdb-3051-4b72-a7ee-4a7bc33a8fd0"/>
-
+<img width="1217" height="683" alt="Screenshot 2025-09-16 at 20 45 05" src="https://github.com/user-attachments/assets/57853ca2-075e-4a96-8748-b5985121a86d" />
 
 
 Tech Stack
